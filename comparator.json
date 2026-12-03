@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Mathoverflow512565.exists_least_admissibleSize",
+    "Mathoverflow512565.exists_bounded_exponent_variety_superexponential",
+    "Mathoverflow512565.mathoverflow_512565"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
